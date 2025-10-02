@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>ACTIVIDAD 2</title>
+    <style>
+        body{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            background-color: #ffffff;
+        }
+        .section-header{
+            text-align: center;
+      margin: 40px 0 20px;
+      font-weight: bold;
+      color: #007b83;
+        }
+        .destino-box {
+      border-radius: 12px;
+      padding: 20px;
+      color: white;
+      min-height: 160px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+        .destino-box h5 {
+            font-weight: bold;}
+        .card-destino{
+            border-radius: 12px;
+          overflow: hidden;
+          box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+          transition: transform 0.3s ease;
+        }
+        .destino-img {
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      color: white;}
+      .destino-img::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      border-radius: 12px;
+      background: rgba(0,0,0,0.4);
+    }
+    .destino-img > * {
+      position: relative;
+      z-index: 1;
+    }
+    .btn-explore {
+      background-color: #fff;
+      color: #000;
+      border-radius: 20px;
+      padding: 5px 15px;
+      font-weight: bold;
+      align-self: start;
+    }
+    .btn-explore:hover {
+      background-color: #007bff;
+      color: #fff;
+    }
+    </style>
+</head>
+<body>
+    <div class="container text-center mt-4">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h5 class="fw-bold">Destinos Únicos</h5>
+            <p>Descubre lugares que solo Colombia puede ofrecer, desde playas caribeñas hasta montañas andinas.</p>
+          </div>
+          <div class="col-md-4">
+            <h5 class="fw-bold">Guías Expertos</h5>
+            <p>Nuestros guías locales te mostrarán los secretos mejor guardados de cada región.</p>
+          </div>
+          <div class="col-md-4">
+            <h5 class="fw-bold">Viaje Seguro</h5>
+            <p>Tu seguridad es nuestra prioridad, con protocolos establecidos en nuestros destinos.</p>
+          </div>
+        </div>
+      </div>
+    
+        <div class="container">
+            <h3 class="section-tittle text-center">Destinos Imperdibles</h3>
+            <div class="row">
+              <div class="col-md-4">
+                <div class="destino-box" style="background-color: #2c1708;">
+                  <img src="https://caracol.com.co/resizer/v2/F55LFMCSAJKUFGIBJAWKFJIIGE.jpg?auth=b050b1dc5a92e4c86395bf43d4013ed6e3b33a5ba122164a269e0e7138744a76&width=650&height=488&quality=70&smart=true" alt="Nariño" class="img-fluid mb-2">
+                  <h5>Nariño</h5>
+                  <p>La joya del Caribe colombiano con su impresionante arquitectura colonial</p>
+                  <button class="btn btn-primary btn-sm">Explorar</button>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="destino-box" style="background-color: #1e0b30;">
+                  <img src="https://www.cali.gov.co/info/caligovco_se/media/pubInt/thumbs/thpubInt_700X400_186322.webp" alt="Cali" class="img-fluid mb-2">
+                  <h5>Cali</h5>
+                  <p>Un viaje al encanto primitivo, historia y cultura vibrante</p>
+                  <button class="btn btn-primary btn-sm">Explorar</button>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="destino-box" style="background-color: #553b0d;">
+                  <img src="https://www.lametronoticias.com/wp-content/uploads/2021/12/barranquilla.jpeg" alt="Barranquilla" class="img-fluid mb-2">
+                  <h5>Barranquilla</h5>
+                  <p>La capital cosmopolita, mezcla perfecta de tradición y modernidad</p>
+                  <button class="btn btn-primary btn-sm">Explorar</button>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="destino-box" style="background-color: #26300c;">
+                  <img src="https://www.peru.travel/Contenido/General/Imagen/es/995/1.1/Rio-Amazonas-desktop.jpg" alt="Amazonas" class="img-fluid mb-2">
+                  <h5>Amazonas</h5>
+                  <p>Adéntrate en la selva más biodiversa del planeta</p>
+                  <button class="btn btn-primary btn-sm">Explorar</button>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="destino-box" style="background-color: #471a25;">
+                  <img src="https://www.elespectador.com/resizer/v2/EE4QHMXKRNFZDJ4N5RMRF4SWCM.jpg?auth=5b008b2210cb52b9bdf2bb392d84fd6858ff0928c8108338ae6628a3326967eb&width=920&height=613&smart=true&quality=60" alt="Huila" class="img-fluid mb-2">
+                  <h5>Huila</h5>
+                  <p>Reconocida por su paisaje cultural cafetero</p>
+                  <button class="btn btn-primary btn-sm">Explorar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+    <div class="container text-center">
+        <h3 class="section-tittle" >Lo que dicen nuestros viajeros</h3>
+        <div class="row" >
+            <div class="col-md-4">
+                <p>Mi viaje a Cartagena fue increíble</p>
+                <p><strong>Leidy Narvaez,Nariño</strong></p>
+            </div>
+            <div class="col-md-4">
+                <p>La experiencia en El Café colombiano fue única.</p>
+                <p><strong>Daniel.Suiza</strong></p>
+            </div>
+            <div class="col-md-4">
+                <p>San Andrés es un paraíso</p>
+                <p><strong>Laura chen, Canada</strong></p>
+            </div>
+            
+              
+        
+            
+</div>
+        </div>
+    </div>
+</div>
+    <footer class="mt-5">
+        <div class="container" >
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Colombia Travel</h5>
+                    <p>Tu agencia de confianza para descubrir los tesoros de Colombia. Más de 10 años creando experiencias inolvidables.</p>
+                    <div>
+                        <a href=""><i class="bi bi-facebook" ></i></a>
+                        <a href=""><i class="bi bi-WhatsApp" ></i></a>
+                        <a href=""><i class="bi bi-Instagram" ></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5>Enlaces Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">Inicio</a></li>
+                        <li><a href="">Destinos</a></li>
+                        <li><a href="">Tours</a></li>
+                        <li><a href="">Contactos</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>contacto</h5>
+                    <p>Popapan,Colombia</p>
+                    <p>📞 +57 316 508 1275</p>
+                    <P>📧 leidynaravez@gmail.com</P>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
